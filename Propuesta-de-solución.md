@@ -1,3 +1,5 @@
+# Image Generation
+
 **Modelo seleccionado**: SDXL (Stable Diffusion XL) [Desarrollado por Stability AI]
 
 **Tipo de modelo**: Modelo generativo texto-imagen
@@ -30,3 +32,22 @@ Uso permitido del modelo seleccionado:
 1. Generación de latentes con el modelo base
 1. Refinamiento de latentes
 1. Posprocesamiento y visualización
+
+
+# Text Generation
+
+**Modelo seleccionado**: gpt-4 [Desarrollado por OpenAI
+
+**Tipo de modelo**: Modelo generativo texto-texto
+
+**Descripción del modelo**:
+
+Es un modelo capaz de generar texto a partir de un prompt. A este texto se le puede dar formato y tono.
+
+**Licencias del modelo seleccionado**: 
+
+Uso permitido del modelo seleccionado: 
+
+**Limitaciones del modelo:**
+
+**Arquitectura básica de la solución:**
