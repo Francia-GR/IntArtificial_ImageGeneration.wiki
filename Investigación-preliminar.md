@@ -1,6 +1,3 @@
-
-# IntArtificial_ImageGeneration
-
 # **Investigacion Preliminar**
 
 ## **Dall-E**
