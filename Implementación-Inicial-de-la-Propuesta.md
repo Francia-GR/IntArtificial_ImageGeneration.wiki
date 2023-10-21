@@ -2,7 +2,11 @@ Esta implementación se encuentra en la carpeta **Implementation of Proposal** y
 
 Dentro de esta carpeta se encuentra el notebook ***IMAGE_GENERATION_sd_dreambooth_training.ipynb***. A continuación se describe el modelo y la detalles de la implementación del mismo para la resolución del reto.
 
-## **Generación de Imagenes**
+## **Generación de Texto**
+
+(aqui ponen lo suyo xd)
+
+## **Generación de Imágenes**
 
 El modelo utilizado es de Stable Difussion (cuenta con licencia del tipo MIT*). En la primera sección del código se instalan e importan las librerías necesarias para el uso del modelo. Posteriormente, se encuentra la sección correspondiente a Fine-Tuning
 
