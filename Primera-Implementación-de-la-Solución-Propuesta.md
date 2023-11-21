@@ -4,7 +4,12 @@ Dentro de esta carpeta se encuentra el notebook ***IMAGE_GENERATION_sd_dreamboot
 
 ## **Generación de Texto**
 
-(aqui ponen lo suyo xd)
+Para la generación automática de textos de promociones en nuestro proyecto, hemos integrado con éxito la API de GPT-4 de OpenAI. La configuración inicial implicó establecer una conexión segura y eficiente con la API, garantizando que nuestro sistema interactúe sin problemas con el avanzado modelo de lenguaje.
+
+Con los datos de nuestro inventario, que incluyen detalles esenciales como nombres de productos, características y precios, GPT-4 se encarga de elaborar descripciones promocionales. Esta tarea se realiza mediante un proceso automatizado donde el modelo recibe la información del producto y, aprovechando su habilidad para entender y generar texto natural, crea promociones únicas y atractivas. Hemos prestado especial atención a que estas descripciones no solo sean informativas, sino que también capten la atención de los clientes potenciales, destacando las cualidades y beneficios de cada artículo.
+
+Un aspecto crucial de este proceso ha sido la fase de optimización. A través de pruebas iterativas, hemos ajustado los parámetros de la generación de texto, como longitud, estilo y tono, para alinear las promociones con nuestras preferencias. Esta optimización es un proceso dinámico, que evoluciona constantemente en respuesta a las tendencias del mercado y los comentarios de los usuarios.
+
 
 ## **Generación de Imágenes**
 
